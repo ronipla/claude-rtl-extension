@@ -1,0 +1,12 @@
+/* AI RTL Extension - Minimal CSS */
+/* Code blocks should always stay LTR even when RTL is applied via JS */
+pre,
+code,
+.code-block__code,
+code-block,
+.code-block,
+.markdown-code-block,
+devsite-code {
+  direction: ltr !important;
+  text-align: left !important;
+}

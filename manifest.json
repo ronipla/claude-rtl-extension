@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "AI RTL",
+  "version": "2.0.0",
+  "description": "Adds RTL alignment toggle for AI chat responses with Hebrew content — supports Claude, Perplexity, Gemini, NotebookLM, and Grok",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://claude.ai/*",
+        "https://www.claude.ai/*",
+        "https://*.perplexity.ai/*",
+        "https://gemini.google.com/*",
+        "https://notebooklm.google.com/*",
+        "https://grok.com/*",
+        "https://grok.x.ai/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_end",
+      "all_frames": true
+    }
+  ]
+}

@@ -108,7 +108,7 @@ console.log('[AI RTL] Extension loaded on:', window.location.href);
         cancelFadeOut();
         fadeOutTimer = setTimeout(() => {
             if (btn && btn.parentNode) {
-                btn.style.setProperty('opacity', '0.35', 'important');
+                btn.style.setProperty('opacity', '0.55', 'important');
             }
         }, 3000);
     }
@@ -148,8 +148,8 @@ console.log('[AI RTL] Extension loaded on:', window.location.href);
             'width: 34px !important',
             'height: 34px !important',
             'border-radius: 12px !important',
-            'border: 1px solid rgba(0, 0, 0, 0.08) !important',
-            'background: rgba(255, 255, 255, 0.6) !important',
+            'border: 1px solid rgba(0, 0, 0, 0.25) !important',
+            'background: rgba(240, 240, 245, 0.85) !important',
             'backdrop-filter: blur(24px) saturate(200%) !important',
             '-webkit-backdrop-filter: blur(24px) saturate(200%) !important',
             'color: rgba(0, 0, 0, 0.75) !important',
@@ -261,15 +261,15 @@ console.log('[AI RTL] Extension loaded on:', window.location.href);
         const btn = document.getElementById('claude-rtl-toggle');
         if (!btn) return;
         if (active) {
-            btn.style.setProperty('background', 'rgba(255, 255, 255, 0.6)', 'important');
-            btn.style.setProperty('box-shadow', '0 0 12px rgba(255, 255, 255, 0.5), 0 0 4px rgba(200, 200, 255, 0.3)', 'important');
-            btn.style.setProperty('border', '1px solid rgba(255, 255, 255, 0.35)', 'important');
-            btn.style.setProperty('color', 'rgba(0, 0, 0, 0.75)', 'important');
+            btn.style.setProperty('background', 'rgba(230, 240, 255, 0.9)', 'important');
+            btn.style.setProperty('box-shadow', '0 0 12px rgba(100, 150, 255, 0.4), 0 0 4px rgba(100, 150, 255, 0.2)', 'important');
+            btn.style.setProperty('border', '1px solid rgba(100, 150, 255, 0.5)', 'important');
+            btn.style.setProperty('color', 'rgba(0, 0, 0, 0.85)', 'important');
             btn.title = 'RTL מופעל - לחץ לביטול';
         } else {
-            btn.style.setProperty('background', 'rgba(255, 255, 255, 0.6)', 'important');
-            btn.style.setProperty('box-shadow', '0 1px 8px rgba(0, 0, 0, 0.08), inset 0 0.5px 0 rgba(255, 255, 255, 0.8)', 'important');
-            btn.style.setProperty('border', '1px solid rgba(0, 0, 0, 0.08)', 'important');
+            btn.style.setProperty('background', 'rgba(240, 240, 245, 0.85)', 'important');
+            btn.style.setProperty('box-shadow', '0 1px 8px rgba(0, 0, 0, 0.12), inset 0 0.5px 0 rgba(255, 255, 255, 0.8)', 'important');
+            btn.style.setProperty('border', '1px solid rgba(0, 0, 0, 0.25)', 'important');
             btn.style.setProperty('color', 'rgba(0, 0, 0, 0.75)', 'important');
             btn.title = 'Toggle RTL / יישור לימין';
         }
